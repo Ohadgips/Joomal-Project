@@ -1,0 +1,17 @@
+Backup:
+
+chmod +x ./backup/backup.sh
+
+./backup/backup.sh
+
+git add.
+
+git commit -m "backup number..."
+
+git push
+
+Restore:
+
+chmod +x ./backup/restore.sh
+
+./backup/restore.sh
