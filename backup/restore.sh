@@ -4,7 +4,7 @@ set -e
 
 # === Config ===
 DB_CONTAINER=joomla_db
-JOOMLA_CONTAINER=joomla
+JOOMLA_CONTAINER=joomla_web
 DB_NAME=joomla_db
 DB_USER=root
 DB_PASSWORD=my-secret-pw
