@@ -1,0 +1,41 @@
+version: "3.9"
+
+services:
+  db:
+    image: mysql:8.3
+    container_name: joomla_db
+    restart: always
+    command: ["mysqld", "--default-authentication-plugin=mysql_native_password"]
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - joomla_net
+
+  joomla:
+    image: joomla:latest
+    container_name: joomla_web
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      JOOMLA_DB_HOST: db:3306
+      JOOMLA_DB_USER: ${JOOMLA_DB_USER}
+      JOOMLA_DB_PASSWORD: ${JOOMLA_DB_PASSWORD}
+      JOOMLA_DB_NAME: ${MYSQL_DATABASE}
+    volumes:
+      - joomla_data:/var/www/html
+    depends_on:
+      - db
+    networks:
+      - joomla_net
+
+volumes:
+  db_data:
+  joomla_data:
+
+networks:
+  joomla_net:
+    driver: bridge

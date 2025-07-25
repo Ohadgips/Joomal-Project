@@ -1,0 +1,19 @@
+Joomla website name: Glossary - Final Project
+
+Admin User:
+name: demoadmin
+username: demoadmin
+password: secretpassword
+
+Ohad User:
+name: Ohad
+username: OG_Joomla
+password: 12345678oggo
+
+Yuval User:
+name: Yuval
+username: YS_Joomla
+password: 12345678yssy
+
+
+
