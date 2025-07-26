@@ -6,7 +6,7 @@ in the ubuntu terminal
 3. `docker compose up -d`  
 
 ## Load The Backup Of The Website
-after doink the last line   
+after doing the last line   
 1. `chmod +x ./backup/restore.sh`   
 2. `./backup/restore.sh`   
 then can get to the website freely can use need to search - http://localhost:8080   
