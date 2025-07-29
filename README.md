@@ -2,7 +2,7 @@
 ## How To Start Joomla
 in the ubuntu terminal
 1. `git clone https://github.com/Ohadgips/Joomal-Project.git`   
-2. `cd Joomal Project`   
+2. `cd Joomal-Project`   
 3. `docker compose up -d`  
 
 ## Load The Backup Of The Website
