@@ -1,7 +1,7 @@
 # Joomal-Project:
 
 ## Generall informetion:
--Who are we?
+*Who are we?
 Yuval Shwartz and Ohad Gibs, software engineer student from afeka college.
 
 -What been asked of as?
