@@ -4,13 +4,13 @@
 - Who are we?
 Yuval Shwartz and Ohad Gibs, software engineer student from afeka college.
 
--What been asked of as?
+- What been asked of as?
 Create a website with all the course glossary using joomla for the website and MySQL for the database operating with docker.
 
--What you done?
+- What you done?
 created a user frindly website containing a smart search and categorize using joomla with bush sript to setup and cleanup reload and buckup, and managed and automation with git.
 
--What we use:
+- What we use:
 1. Joomla
 2. MySQL
 3. Bush(Scripting)
@@ -24,8 +24,8 @@ in the ubuntu terminal
 2. `chmod +x Joomal-Project/backup/setup.sh`   
 3. `./Joomal-Project/backup/setup.sh`  
 note: setup is a bush script that do the folowing:
--runs the Joomla project and all its components in the background.
--reload the last save file for the website
+- Runs the Joomla project and all its components in the background.
+- Reload the last save file for the website.
    
 then can get to the website freely can use need to search - http://bush script that localhost:8080   
 to go to the admin page - http://localhost:8080/administrator   
