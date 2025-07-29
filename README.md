@@ -2,12 +2,15 @@
 
 ## Generall informetion:
 - Who are we?
+
 Yuval Shwartz and Ohad Gibs, software engineer student from afeka college.
 
 - What been asked of as?
+
 Create a website with all the course glossary using joomla for the website and MySQL for the database operating with docker.
 
 - What you done?
+
 created a user frindly website containing a smart search and categorize using joomla with bush sript to setup and cleanup reload and buckup, and managed and automation with git.
 
 - What we use:
