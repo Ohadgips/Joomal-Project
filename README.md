@@ -1,19 +1,19 @@
 # Joomal-Project:
 
 ## Generall informetion:
-- Who are we?
+- About us
 
 Yuval Shwartz and Ohad Gibs, software engineer student from afeka college.
 
-- What been asked of as?
+- What task we have been given?
 
 Create a website with all the course glossary using joomla for the website and MySQL for the database operating with docker.
 
-- What you done?
+- What we created?
 
 created a user frindly website containing a smart search and categorize using joomla with bush sript to setup and cleanup reload and buckup, and managed and automation with git.
 
-- What we use:
+- What did we use:
 1. Joomla
 2. MySQL
 3. Bush(Scripting)
@@ -44,7 +44,7 @@ in the terminal
 1. `cd Joomal Project`   
 2. `chmod +x ./backup/backup.sh`  
 3. `./backup/backup.sh`   
-4. `git add .`
+4. `git add .`   
 4.1 add who are you: `git config --global user.email "you@example.com"`
     and `git config --global user.name "Your Name"`
 5. `git commit -m "backup number 0??"`
